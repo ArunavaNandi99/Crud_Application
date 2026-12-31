@@ -1,0 +1,47 @@
+#server:
+#  port: 8080
+##  servlet:
+##    session:
+##      timeout: ${APP_SESSION_TIMEOUT:30m}
+##      cookie:
+##        http-only: true
+##        secure: ${APP_COOKIE_SECURE:false}
+##        same-site: lax
+#
+#spring:
+#  application:
+#    name: oauth-crud
+#  datasource:
+#    url: ${DB_URL:jdbc:postgresql://localhost:5432/users}
+#    username: postgres
+#    password: arunava
+#  jpa:
+#    hibernate:
+#      ddl-auto: update
+##    open-in-view: false
+##  session:
+##    store-type: jdbc
+##    jdbc:
+##      initialize-schema: always
+##  spring:
+##    security:
+##      oauth2:
+##        client:
+##          registration:
+##            nam:
+##              provider: nam
+##              client-id: 6fe51d14-15a9-4d92-942d-55399c65ea8c
+##              client-secret: xC-ZfDWUI3UYWeNRjn1U9j-b-RI8JVsysjEYJyB3-5LM6I1c4orhRq5Xphi7KZVGMuxyvpcYwTOsZR5_QmaYvA
+##              client-authentication-method: client_secret_post
+##              authorization-grant-type: authorization_code
+##              redirect-uri: http://localhost:8080/login/oauth2/code/nam
+##              scope: openid,profile,email
+##          provider:
+##            nam:
+##              issuer-uri: https://sso.example.com/nidp/oauth/nam
+#
+#logging:
+#  level:
+#    org.springframework.security: DEBUG
+#    org.springframework.security.oauth2: TRACE
+#    org.springframework.web.client.RestTemplate: DEBUG
