@@ -1,0 +1,16 @@
+# Spring Boot configuration
+application.properties
+**/application.properties
+
+# Compiled files
+target/
+**/target/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+*.iml
