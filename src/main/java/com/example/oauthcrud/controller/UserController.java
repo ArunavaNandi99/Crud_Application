@@ -37,10 +37,10 @@ public class UserController {
         }
 
         return ResponseEntity.ok(Map.of(
-                "name", user.getFullName(),
-                "email", user.getEmail(),
-                "subject", user.getSubject(),
-                "picture", user.getPicture() == null ? "" : user.getPicture()
+                "name", user.getPreferredUsername(),
+                "email", user.getWebsite(),
+                "subject", user.getName(),
+                "picture", user.getIssuer()
         ));
     }
 
